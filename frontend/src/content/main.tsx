@@ -1,0 +1,1 @@
+console.log('[CRXJS] content script loaded')
